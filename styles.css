@@ -1,11 +1,11 @@
 @font-face {
     font-family: unkempt;
-    src: url(./Unkempt-Regular.ttf);
+    src: url(./ttf/Unkempt-Regular.ttf);
     font-weight: normal;
 }
 @font-face {
     font-family: noto;
-    src: url(./NotoSans-Regular.ttf);
+    src: url(./ttf/NotoSans-Regular.ttf);
     font-weight: normal;
 }
 
